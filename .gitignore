@@ -1,0 +1,31 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---------- Large raw data ----------
+# The Kaggle CSVs are about 540 MB. The small category JSON files stay tracked.
+data/*.csv
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+*.zip
+build/
+dist/
+package/
+layer/
+.aws-sam/
+
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
