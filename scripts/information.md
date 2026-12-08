@@ -7,8 +7,6 @@ Script - yt-data-pipeline-script-riffa
 Athena Results Bucket - yt-data-pipeline-glue-athena-query-result-riffa
 
 
-SNS ARN: arn:aws:sns:ap-south-1:469294532531:yt-data-pipeline-alerts-dev
-
 Glue Databases:
 
 Glue Bronze - yt-pipeline-bronze
