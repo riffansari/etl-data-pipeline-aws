@@ -1,4 +1,4 @@
-# ☁️ YouTube Trending Data Pipeline on AWS
+# YouTube Trending Data Pipeline on AWS
 
 **Serverless data engineering on AWS | Bronze → Silver → Gold**
 
@@ -50,7 +50,7 @@ The pipeline is built from these AWS services:
 - **AWS Step Functions** runs the steps in order and decides what happens next.
 - **Amazon Athena** queries the catalogued tables with SQL.
 - **Amazon SNS** sends success and failure notifications.
-- **Amazon CloudWatch** collects the logs used for troubleshooting.
+- **Amazon CloudWatch** collects the logs used for troubleshooting., 
 - **AWS IAM** controls what each service is allowed to do.
 
 ---
@@ -61,7 +61,7 @@ Trending-video data is useful to media, marketing and content teams, but raw API
 
 **What the pipeline delivers**
 
-- **A refresh that runs itself.** One orchestrated run takes data from ingestion to finished analytics tables, retrying on temporary failures.
+- **A refresh that runs itself.** One orchestrated run takes data from ingestion to finished analytics tablesretrying on temporary failures.
 - **Reports built on checked data only.** A quality gate stops the Gold build when the data fails its checks, so bad data never reaches the analytics layer.
 - **One schema from two sources.** Historical Kaggle files and live API responses are brought into the same set of columns.
 - **Shared business metrics.** Engagement rate, like ratio, times trending and category share are calculated once, in the Gold layer, so every analyst works from the same definitions.
