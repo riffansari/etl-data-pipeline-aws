@@ -15,5 +15,7 @@ yt-data-pipeline-glue-athena-query-result-riffa
 Glue Databases:
 
 Glue Bronze - yt-pipeline-bronze
+
 Glue Silver - yt-pipeline-silver
+
 Glue Gold  - yt-pipeline-gold
